@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "jsx": "preserve",
+    // "jsx": "react",
+    // "jsx": "react-jsx",
+    "module": "preserve",
+    "noEmit": true,
+    "strict": true,
+    "target": "esnext"
+  }
+}

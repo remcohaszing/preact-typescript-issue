@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "@types/react": "19.1.12",
+    "preact": "10.27.1",
+    "typescript": "5.9.2"
+  }
+}
